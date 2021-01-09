@@ -1,1 +1,0 @@
-https://github.com/dusanfedor/dusanfedor.github.io.wiki.git
